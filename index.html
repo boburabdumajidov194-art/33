@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./tailwind.config.js">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#1F242D] max-xl:scale-75 max-md:scale-50">
+    <header class="flex py-6 justify-between px-4">
+        <h1 class="text-white pl-32 text-3xl">Portfolio</h1>
+        <div class=" ">
+            <div class="flex gap-9 text-white max-lg:hidden">
+            <p class="hover:text-[#00EEFF]">Home</p>
+            <p class="hover:text-[#00EEFF]">About</p>
+            <p class="hover:text-[#00EEFF]">Services</p>
+            <p class="hover:text-[#00EEFF]">Portfolio</p>
+            <p class="hover:text-[#00EEFF]">Contact</p>
+        </div>
+            <img class="hidden max-lg:block
+" src="./Icon.svg" alt="">
+        </div>
+    </header>
+    <main>
+        <section class="text-white flex justify-around max-[1100px]:flex-col ">
+            <div class="max-w-[636px] flex-col gap-5 pt-[200px] pl-[100px]">
+                <h2 class="text-3xl py-3"><b>Hello It's Me</b></h2>
+                <h1 class="text-5xl"><b>John Kendric</b></h1>
+                <h2 class="text-3xl py-3"><b>And i'm <span class="text-[#00EEFF]">frontend developer</span></b></h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero labore
+                    exercitationem, iste iusto unde eos.</p>
+                <div class="flex gap-5 py-5">
+                    <img src="./Link.svg" alt="">
+                    <img src="./Link (1).svg" alt="">
+                    <img src="./Link (2).svg" alt="">
+                    <img src="./Link (3).svg" alt="">
+
+                </div>
+                <button class="bg-[#00EEFF] py-3 px-7 rounded-3xl text-[#1F242D]"><b>Download SV</b></button>
+
+            </div>
+            <img  class="max-w-[607px] max-[1100px]:" src="./1d68639bfc06c716426b7e4ff485c1692da1b78c.png" alt="">
+
+        </section>
+        <h1 class="text-4xl text-white flex justify-center pt-28"><b>Our <span
+                    class="text-[#00EEFF]">Services</span></b></h1>
+        <div class="grid grid-cols-3 pt-28 px-9 gap-4 max-xl:grid-cols-2 px-40 
+        max-lg:grid-cols-1 gap-20">
+            <div class="text-white bg-[#333b49] rounded-2xl max-w-[380px] min-w-[250px] max-h-[500px]">
+                <img class="m-auto mt-6" src="./Icon.png" alt="">
+                <h1 class="px-24 text-xl py-5"><b>Web Development</b></h1>
+                <p class="px-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero
+                    laboreexercitationem, iste iusto unde eos.</p>
+                <button class="mx-26 mt-6 bg-[#00EEFF] py-3 px-7 rounded-3xl text-[#1F242D]
+"><b>Read more</b></button>
+            </div>
+            <div class="text-white bg-[#333b49] rounded-2xl max-w-[380px] min-w-[250px] max-h-[500px]">
+                <img class="m-auto mt-6" src="./Icon (1).svg" alt="">
+                <h1 class="px-26 text-xl py-5"><b>Graphic Design</b></h1>
+                <p class="px-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero
+                    laboreexercitationem, iste iusto unde eos.</p>
+                <button class="mx-26 mt-6 bg-[#00EEFF] py-3 px-7 rounded-3xl text-[#1F242D]
+"><b>Read more</b></button>
+            </div>
+            <div class="text-white bg-[#333b49] rounded-2xl max-w-[380px] min-w-[250px] max-h-[500px] lg:w-[380px] ">
+                <img class="m-auto mt-6" src="./Icon (2).svg" alt="">
+                <h1 class="px-26 text-xl py-5"><b>Digital Marketing</b></h1>
+                <p class="px-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nulla libero
+                    laboreexercitationem, iste iusto unde eos.</p>
+                <button class="mx-26 mt-6 bg-[#00EEFF] py-3 px-7 rounded-3xl text-[#1F242D]
+"><b>Read more</b></button>
+            </div>
+        </div>
+        <section class="bg-[#333b49] mt-72">
+            <h1 class="text-white text-4xl flex justify-center pt-10"><b>Latest <span
+                        class="text-[#00eeff]">Project</b></span></h1>
+            <div class="grid grid-cols-3 pt-10 px-[129px] max-xl:grid-cols-2 max-lg:grid-cols-1">
+                <img src="./Overlay+Shadow.svg" alt="">
+                <img src="./Overlay+Shadow.svg" alt="">
+                <img src="./Overlay+Shadow.svg" alt="">
+                <img src="./Overlay+Shadow.svg" alt="">
+                <img src="./Overlay+Shadow.svg" alt="">
+                <img src="./Overlay+Shadow.svg" alt="">
+            </div>
+        </section>
+        <section class="bg-[#232a35]  px-[315px] max-md:px-[35px]">
+            <h1 class="text-white text-4xl flex justify-center py-10"><b>Contact <span
+                        class="text-[#00eeff]">Me!</b></span></h1>
+            <div class="flex justify-center px-2 max-lg:flex-col">
+                <input class="w-[100%] min-w-[280px] bg-[#333b49] rounded-lg py-4 my-1 mx-1 px-2" placeholder="Full Name"
+                    type="text">
+                <input class="w-[100%] bg-[#333b49] rounded-lg py-4 my-1 mx-1 px-2" placeholder="Email Address"
+                    type="text">
+            </div>
+            <div class="flex justify-center max-lg:flex-col max-md:justify-start">
+                <input class="w-[100%] bg-[#333b49] rounded-lg py-4 my-1 mx-1 px-2" placeholder="Mobile Number"
+                    type="text">
+                <input class="w-[100%] bg-[#333b49] rounded-lg py-4 my-1 mx-1 px-2" placeholder="Email Subject"
+                    type="text">
+            </div>
+
+            <textarea class="min-w-[280px] w-[100%] h-[280px]  bg-[#333b49] rounded-lg " name="" id=""></textarea>
+            <div class="flex justify-center">
+            <button class=" my-6 bg-[#00EEFF] py-3 px-7  rounded-3xl text-[#1F242D] 
+"><b>Send message</b></button></div>
+        </section>
+    </main>
+    <footer class="bg-[#333b49] flex justify-around">
+<p class="py-7">Copyright © 2023 by Codehal | All Rights Reserved.</p>
+<img class="w-10 h-10 mt-4" src="./Link.png" alt="">
+    </footer>
+</body>
+
+</html>
